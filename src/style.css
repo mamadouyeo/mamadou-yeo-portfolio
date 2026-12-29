@@ -991,6 +991,22 @@ svg {
   }
 }
 
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.footer .brand img {
+  width: 55px;
+  height: 55px;
+}
 /* ============================================================
    ACCESSIBILITÉ : mouvement réduit
    ============================================================ */

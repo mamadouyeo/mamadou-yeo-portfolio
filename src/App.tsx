@@ -183,9 +183,9 @@ export default function App() {
     <main>
       {/* HEADER */}
       <header className="header">
-        <a className="brand" href="#top">
-          MY<span>.</span>
-        </a>
+       <a className="brand" href="#top" aria-label="Accueil - Mamadou Yéo">
+  <img src="/logo-my.png" alt="Logo MY - Mamadou Yéo" />
+</a>
 
         <button
           type="button"
